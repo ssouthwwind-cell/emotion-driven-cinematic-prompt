@@ -1,0 +1,5 @@
+interface:
+  display_name: Emotion Driven Cinematic Prompt
+  short_description: Writes emotion-led cinematic prompts with clean anime and live-action image controls.
+  icon: 🎬
+  color: '#5B6CFF'
